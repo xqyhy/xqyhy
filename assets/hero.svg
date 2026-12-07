@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="xqyhy — systems, automation, tooling">
+  <title>xqyhy</title>
+
+  <!--
+    气质定位：工程感 · 克制 · 但要有"系统在运行"的视觉
+    - 背景一层低透明度节点网络，光点沿链路巡航（animateMotion）
+    - 指标条从 0 生长，数字轻微呼吸
+    - 静态首帧完整可读：所有元素默认满值，动画只做增强
+  -->
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05060A"/>
+      <stop offset="50%" stop-color="#0A0C12"/>
+      <stop offset="100%" stop-color="#040508"/>
+    </linearGradient>
+
+    <radialGradient id="halo" cx="0.30" cy="0.30" r="0.65">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="halo2" cx="0.88" cy="0.85" r="0.5">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="fine" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" stroke="#E8EDF5" stroke-opacity="0.028" stroke-width="1" fill="none"/>
+    </pattern>
+
+    <linearGradient id="rulefade" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8EDF5" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#E8EDF5" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#E8EDF5" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="met" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <clipPath id="stream"><rect x="0" y="364" width="1200" height="26"/></clipPath>
+    <clipPath id="nameReveal"><rect x="40" y="80" width="700" height="150"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <rect width="1200" height="400" fill="url(#halo)"/>
+  <rect width="1200" height="400" fill="url(#halo2)"/>
+  <rect width="1200" height="400" fill="url(#fine)"/>
+
+  <!-- ================= 背景节点网络 ================= -->
+  <g opacity="0.55">
+    <!-- 连线 -->
+    <g stroke="#22D3EE" stroke-opacity="0.18" stroke-width="1" fill="none">
+      <path id="p1" d="M120 120L320 78L520 138L700 96L900 150"/>
+      <path id="p2" d="M120 120L260 250L470 300L680 246L900 300"/>
+      <path id="p3" d="M320 78L260 250M520 138L470 300M700 96L680 246M900 150L900 300"/>
+      <path id="p4" d="M1000 110L1120 190L1040 300"/>
+    </g>
+
+    <!-- 节点 -->
+    <g fill="#22D3EE">
+      <circle cx="120" cy="120" r="3"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="320" cy="78"  r="2.4"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.1s" begin="0.5s" repeatCount="indefinite"/></circle>
+      <circle cx="520" cy="138" r="2.8"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="2.9s" begin="1.1s" repeatCount="indefinite"/></circle>
+      <circle cx="700" cy="96"  r="2.2"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+      <circle cx="900" cy="150" r="3"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.2s" begin="1.6s" repeatCount="indefinite"/></circle>
+      <circle cx="260" cy="250" r="2.6"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+      <circle cx="470" cy="300" r="2.2"><animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.6s" begin="1.9s" repeatCount="indefinite"/></circle>
+      <circle cx="680" cy="246" r="2.8"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.1s" begin="1.2s" repeatCount="indefinite"/></circle>
+      <circle cx="1000" cy="110" r="2.6"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.9s" begin="0.7s" repeatCount="indefinite"/></circle>
+      <circle cx="1120" cy="190" r="2.2"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="4.6s" begin="1.5s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- 光点沿链路巡航 -->
+    <g fill="#7DD3FC">
+      <circle r="2.6">
+        <animateMotion dur="6.5s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#p1"/>
+        </animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="6.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2.2">
+        <animateMotion dur="8.2s" begin="2.1s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#p2"/>
+        </animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="8.2s" begin="2.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2" fill="#A5F3FC">
+        <animateMotion dur="7.4s" begin="4.3s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#p4"/>
+        </animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="7.4s" begin="4.3s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- ================= 顶部标尺 ================= -->
+  <g stroke="#E8EDF5" stroke-opacity="0.12">
+    <path d="M40 34H1160">
+      <animate attributeName="stroke-opacity" values="0.03;0.14;0.12" keyTimes="0;0.4;1" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M40 34V42M140 34V40M240 34V42M340 34V40M440 34V42M540 34V40M640 34V42M740 34V40M840 34V42M940 34V40M1040 34V42M1160 34V40"/>
+  </g>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" letter-spacing="2.6" fill="#E8EDF5" fill-opacity="0.34">
+    <text x="40" y="26">INDEX / PROFILE</text>
+    <text x="1160" y="26" text-anchor="end">REV 2026.12</text>
+  </g>
+
+  <!-- ================= 主标题：先遮罩揭示，再常态 ================= -->
+  <g clip-path="url(#nameReveal)">
+    <text x="40" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-weight="700" font-size="132" letter-spacing="-6.5" fill="#F4F7FB">xqyhy</text>
+  </g>
+
+  <rect x="42" y="216" width="616" height="1" fill="url(#rulefade)"/>
+
+  <text x="42" y="248" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="21" letter-spacing="0.4" fill="#E8EDF5" fill-opacity="0.66">只做能跑起来的东西 —— 自托管、自动化、机器人工具链</text>
+
+  <!-- ================= 左下信息 ================= -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" letter-spacing="2.2" fill="#E8EDF5" fill-opacity="0.30">
+    <text x="42" y="300">STACK</text>
+    <text x="42" y="326">ENV</text>
+    <text x="42" y="352">MAIL</text>
+  </g>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="1.2" fill="#E8EDF5" fill-opacity="0.78">
+    <text x="120" y="300">Python · TypeScript · Rust · Bash</text>
+    <text x="120" y="326">Linux · Docker · SQLite · Nginx</text>
+    <text x="120" y="352">FOX-fox_fox@qq.com</text>
+  </g>
+
+  <!-- ================= 右侧指标 ================= -->
+  <g transform="translate(760 96)">
+    <path d="M0 0V208" stroke="#E8EDF5" stroke-opacity="0.12"/>
+
+    <text x="28" y="18" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="2.4" fill="#22D3EE" fill-opacity="0.7">REPOSITORIES</text>
+    <text x="28" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-weight="700" font-size="42" letter-spacing="-1.5" fill="#F4F7FB">16</text>
+    <g transform="translate(96 46)">
+      <rect width="140" height="3" rx="1.5" fill="#E8EDF5" fill-opacity="0.10"/>
+      <rect width="128" height="3" rx="1.5" fill="url(#met)">
+        <animate attributeName="width" values="128;128;0;128" keyTimes="0;0.5;0.56;0.9" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <text x="28" y="102" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2.4" fill="#22D3EE" fill-opacity="0.7">STARS EARNED</text>
+    <text x="28" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-weight="700" font-size="42" letter-spacing="-1.5" fill="#F4F7FB">5</text>
+    <g transform="translate(96 130)">
+      <rect width="140" height="3" rx="1.5" fill="#E8EDF5" fill-opacity="0.10"/>
+      <rect width="44" height="3" rx="1.5" fill="url(#met)">
+        <animate attributeName="width" values="44;44;0;44" keyTimes="0;0.42;0.48;0.82" dur="7s" begin="0.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <text x="28" y="186" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="2.4" fill="#22D3EE" fill-opacity="0.7">ASTRBOT PLUGINS</text>
+    <text x="28" y="228" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-weight="700" font-size="42" letter-spacing="-1.5" fill="#F4F7FB">7
+      <animate attributeName="opacity" values="1;0.6;1" dur="4.6s" repeatCount="indefinite"/>
+    </text>
+    <g transform="translate(96 212)">
+      <rect width="140" height="3" rx="1.5" fill="#E8EDF5" fill-opacity="0.10"/>
+      <rect width="98" height="3" rx="1.5" fill="url(#met)">
+        <animate attributeName="width" values="98;98;0;98" keyTimes="0;0.36;0.42;0.76" dur="7s" begin="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- ================= 底部数据流 ================= -->
+  <path d="M40 358H1160" stroke="#E8EDF5" stroke-opacity="0.10"/>
+  <g clip-path="url(#stream)">
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="1.6" fill="#22D3EE" fill-opacity="0.30">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1480 0" dur="30s" repeatCount="indefinite"/>
+      <text x="0" y="382">0x7f3a · build ok · 0x0c91 · deploy ok · 0x44de · lint ok · 0x9b12 · test ok · 0x2ef7 · build ok · 0x8a03 · deploy ok · 0x51cc · lint ok · 0x3d80 · test ok · 0x6b21 · 0 up · </text>
+      <text x="1480" y="382">0x7f3a · build ok · 0x0c91 · deploy ok · 0x44de · lint ok · 0x9b12 · test ok · 0x2ef7 · build ok · 0x8a03 · deploy ok · 0x51cc · lint ok · 0x3d80 · test ok · 0x6b21 · 0 up · </text>
+      <text x="2960" y="382">0x7f3a · build ok · 0x0c91 · deploy ok · 0x44de · lint ok · 0x9b12 · test ok · 0x2ef7 · build ok · 0x8a03 · deploy ok · 0x51cc · lint ok · 0x3d80 · test ok · 0x6b21 · 0 up · </text>
+    </g>
+  </g>
+
+  <g transform="translate(1112 382)">
+    <circle r="3.4" fill="#22D3EE">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="-10" y="4" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" letter-spacing="2" fill="#E8EDF5" fill-opacity="0.3">ONLINE</text>
+  </g>
+
+  <!-- 扫描线 -->
+  <rect x="0" y="-2" width="1200" height="2" fill="#22D3EE" fill-opacity="0.14">
+    <animate attributeName="y" from="-2" to="400" dur="8.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

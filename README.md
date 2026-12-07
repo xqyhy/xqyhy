@@ -1,52 +1,56 @@
 <!--
   xqyhy — GitHub Profile README
-  设计指纹：Film-strip monolith / 深色片头 + 纸质实体（纸白、墨黑、朱红、暗金）
-  动效：SVG 内部 SMIL（GitHub 会剥离 <style>/<script>，但 <img> 引入的 SVG 动画可播）
-  移动端：全站零 <table>，图片用固定 width + center，避免窄屏横向滚动
-  注意：仓库名必须是 xqyhy，否则蛇图与统计卡会 404
+  气质：工程技术感（深色 · 蓝青单色系 · 数据在动）
+  动效：SVG 内部 SMIL（GitHub 剥离 <style>/<script>，但 <img> 引入的 SVG 动画可播）
+  移动端：零 <table>，图片固定 width + center，最小测到 360px
+  注意：仓库名必须是 xqyhy，否则蛇图与统计卡 404
 -->
 
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="xqyhy — self-hosted, bot tooling, break fix ship" />
+  <img src="./assets/hero.svg" width="100%" alt="xqyhy — systems, automation, tooling" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/xqyhy">
-    <img src="./assets/typing.svg" width="560" alt="break it, fix it, ship it" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="./assets/badge.svg" width="170" alt="staff badge: xqyhy / maintainer" />
-</p>
-
-<p align="center">
-  <code>Python</code> &nbsp;·&nbsp; <code>TypeScript</code> &nbsp;·&nbsp; <code>Rust</code> &nbsp;·&nbsp; <code>Linux</code> &nbsp;·&nbsp; <code>Docker</code>
+  <img src="./assets/typing.svg" width="560" alt="break it, fix it, ship it" />
 </p>
 
 ---
 
-### 关于
+### 我在做什么
 
-> 不太爱讲大道理，更喜欢把东西真的做出来。
+**AstrBot 插件** · 机器人工具链 · 自托管服务
 
-- **现在** — 给 AstrBot 写插件，顺手折腾边缘设备
-- **习惯** — 能跑就先跑，跑崩了再改，改完记得写注释
-- **怪癖** — 看到断电就心慌，所以家里塞了台 UPS
-- **来信** — [FOX-fox_fox@qq.com](mailto:FOX-fox_fox@qq.com)
+给群聊写能真正跑起来的东西：日志分析、链接解析、权限闸门、复读控制。
+偏好小而完整的东西 —— 一个文件解决一件事，不引入没必要的依赖。
 
 ---
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="540" alt="terminal: whoami / ls / uptime" />
+  <img src="./assets/arch.svg" width="100%" alt="architecture: ingress to orchestrate to execute" />
 </p>
 
 ---
 
-### 在做的东西
+### 技术栈
+
+**语言**
+`Python` &nbsp; `TypeScript` &nbsp; `Rust` &nbsp; `Bash` &nbsp; `SQL`
+
+**运行时 / 框架**
+`Node.js` &nbsp; `Vite` &nbsp; `FastAPI` &nbsp; `Vue` &nbsp; `Tailwind`
+
+**基础设施**
+`Linux` &nbsp; `Docker` &nbsp; `Nginx` &nbsp; `SQLite` &nbsp; `GitHub Actions` &nbsp; `Cloudflare`
+
+**工具**
+`Neovim` &nbsp; `VS Code` &nbsp; `Postman` &nbsp; `Wireshark`
+
+---
+
+### 公开仓库
 
 **01** &nbsp;[**deep-shaft**](https://github.com/xqyhy/deep-shaft) &nbsp;`TypeScript`
-<br/><sub>深井，一个浏览器小游戏</sub>
+<br/><sub>深井 · 浏览器里的小游戏 · 2 stars</sub>
 
 **02** &nbsp;[**astrbot_plugin_log_analyzer**](https://github.com/xqyhy/astrbot_plugin_log_analyzer) &nbsp;`Python`
 <br/><sub>自动监控、抓取、分析并修复日志问题</sub>
@@ -58,14 +62,16 @@
 <br/><sub>让 bot 学会正确地 @ 人</sub>
 
 <details>
-<summary><b>还有 5 个</b></summary>
+<summary><b>展开其余 12 个仓库</b></summary>
 
 <br/>
 
 - [astrbot_plugin_chat_limit](https://github.com/xqyhy/astrbot_plugin_chat_limit) — 忽略指定用户、闭嘴、限制对话次数
 - [astrbot_plugin_doubao-flavor](https://github.com/xqyhy/astrbot_plugin_doubao-flavor) — 豆包风味发言
 - [astrbot_plugin_vrc_friend_radar](https://github.com/xqyhy/astrbot_plugin_vrc_friend_radar) — VRC 好友动向雷达
-- [NapCatQQ-](https://github.com/xqyhy/NapCatQQ-) — NapCat 归档，保留上游删除的历史版本
+- [astrbot_plugin_parser](https://github.com/xqyhy/astrbot_plugin_parser) — 万能链接解析器
+- [astrbot_plugin_reread](https://github.com/xqyhy/astrbot_plugin_reread) — 复读姬
+- [NapCatQQ-](https://github.com/xqyhy/NapCatQQ-) — NapCat 归档
 - [全部仓库 →](https://github.com/xqyhy?tab=repositories)
 
 </details>
@@ -74,14 +80,12 @@
 
 ### 数据
 
-<!-- 两张卡各自一行，窄屏不并排，避免被压到看不清 -->
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=xqyhy&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&theme=github_dark" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=xqyhy&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&theme=github_dark&title_color=22D3EE&icon_color=3B82F6&text_color=C9D3E0" alt="GitHub stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xqyhy&layout=compact&hide_border=true&langs_count=6&theme=github_dark" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xqyhy&layout=compact&hide_border=true&langs_count=6&theme=github_dark&title_color=22D3EE&text_color=C9D3E0" alt="Top languages" />
 </p>
 
 ---
@@ -100,7 +104,7 @@
 
 <p align="center">
   <sub>
-    <code>GITHUB.COM/XQYHY</code> &nbsp;·&nbsp; <code>BREAK · FIX · SHIP</code><br/>
-    代码写得糙，但能跑；人有点懒，但不会跑。
+    <code>GITHUB.COM/XQYHY</code> &nbsp;·&nbsp; <code>FOX-fox_fox@qq.com</code><br/>
+    能跑就先跑，跑崩了再改，改完记得写注释。
   </sub>
 </p>
