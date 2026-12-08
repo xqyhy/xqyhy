@@ -1,97 +1,91 @@
 <!--
   xqyhy — GitHub Profile README
-  气质：工程技术感（深色 · 蓝青单色系 · 数据在动）
-  动效：SVG 内部 SMIL（GitHub 剥离 <style>/<script>，但 <img> 引入的 SVG 动画可播）
-  移动端：零 <table>，图片固定 width + center，最小测到 360px
-  注意：仓库名必须是 xqyhy，否则蛇图与统计卡 404
+  配色：#CDB4DB 丁香紫 · #FFC8DD 浅粉 · #FFAFCC 玫瑰 · #BDE0FE 天蓝 · #A2D2FF 浅蓝
+  底色：#12101A 近黑紫
+  ─────────────────────────────────────────────
+  已接入（WIDGETS.md 编号）：01 波浪头 · 05 图标轮播 · 09 跑马灯
+  14 折线 · 17 蛇 · 23 文章流 · 25 pin 卡 · 26 提交
+  31 地图 · 32 一言 · 33 名言 · 36 Now Playing · 39 天气 · 40 频谱
+  ─────────────────────────────────────────────
+  蛇图需先建 xqyhy/xqyhy 仓库，否则 404
 -->
 
+<!-- F.36 Now Playing -->
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="xqyhy — systems, automation, tooling" />
+  <img src="./assets/nowplaying.svg" width="100%" alt="now playing" />
+</p>
+
+<!-- A.01 波浪头 -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B1828,45:3A2F52,100:1B1828&height=210&section=header&text=xqyhy&fontSize=74&fontColor=F3EFFA&fontAlignY=33&desc=self-hosted%20%C2%B7%20bot%20tooling%20%C2%B7%20linux&descSize=16&descColor=CDB4DB&descAlignY=56&animation=fadeIn" width="100%" alt="header" />
 </p>
 
 <p align="center">
   <img src="./assets/typing.svg" width="560" alt="break it, fix it, ship it" />
 </p>
 
----
-
-### 我在做什么
-
-**AstrBot 插件** · 机器人工具链 · 自托管服务
-
-给群聊写能真正跑起来的东西：日志分析、链接解析、权限闸门、复读控制。
-偏好小而完整的东西 —— 一个文件解决一件事，不引入没必要的依赖。
-
----
-
 <p align="center">
-  <img src="./assets/arch.svg" width="100%" alt="architecture: ingress to orchestrate to execute" />
+  <b>自托管 · 机器人插件 · 折腾不止</b><br/>
+  <sub>只做能跑起来的东西 —— 一个文件解决一件事，不引入没必要的依赖。</sub>
 </p>
 
 ---
 
 ### 技术栈
 
-**语言**
-`Python` &nbsp; `TypeScript` &nbsp; `Rust` &nbsp; `Bash` &nbsp; `SQL`
+<!-- B.05 图标轮播 -->
+<p align="center">
+  <img src="./assets/marquee.svg" width="100%" alt="tech stack icon marquee" />
+</p>
 
-**运行时 / 框架**
-`Node.js` &nbsp; `Vite` &nbsp; `FastAPI` &nbsp; `Vue` &nbsp; `Tailwind`
+<details>
+<summary><b>展开完整图标墙</b></summary>
 
-**基础设施**
-`Linux` &nbsp; `Docker` &nbsp; `Nginx` &nbsp; `SQLite` &nbsp; `GitHub Actions` &nbsp; `Cloudflare`
+<br/>
 
-**工具**
-`Neovim` &nbsp; `VS Code` &nbsp; `Postman` &nbsp; `Wireshark`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,rust,js,go,c,cpp,docker,linux,nginx,sqlite,redis,git,githubactions,vim,vscode,postman,cloudflare,tailwind,vite&theme=dark" alt="skills" />
+</p>
+
+</details>
+
+<!-- B.09 跑马灯收尾 -->
+<p align="center">
+  <code>PYTHON</code> · <code>TYPESCRIPT</code> · <code>RUST</code> · <code>BASH</code> · <code>NODE</code> · <code>VITE</code> · <code>VUE</code> · <code>TAILWIND</code> · <code>LINUX</code> · <code>DOCKER</code> · <code>NGINX</code> · <code>SQLITE</code>
+</p>
 
 ---
 
 ### 公开仓库
 
-**01** &nbsp;[**deep-shaft**](https://github.com/xqyhy/deep-shaft) &nbsp;`TypeScript`
-<br/><sub>深井 · 浏览器里的小游戏 · 2 stars</sub>
+<!-- E.25 pin 卡 -->
+<p align="center">
+  <a href="https://github.com/xqyhy/deep-shaft">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=xqyhy&repo=deep-shaft&bg_color=12101A&border_color=3A2F52&title_color=CDB4DB&icon_color=FFAFCC&text_color=BDE0FE&hide_border=false" alt="deep-shaft" />
+  </a>
+  <a href="https://github.com/xqyhy/astrbot_plugin_log_analyzer">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=xqyhy&repo=astrbot_plugin_log_analyzer&bg_color=12101A&border_color=3A2F52&title_color=CDB4DB&icon_color=FFAFCC&text_color=BDE0FE&hide_border=false" alt="log_analyzer" />
+  </a>
+</p>
 
-**02** &nbsp;[**astrbot_plugin_log_analyzer**](https://github.com/xqyhy/astrbot_plugin_log_analyzer) &nbsp;`Python`
-<br/><sub>自动监控、抓取、分析并修复日志问题</sub>
+**其他项目**
 
-**03** &nbsp;[**astrbot_plugin_jmcomic-Download**](https://github.com/xqyhy/astrbot_plugin_jmcomic-Download) &nbsp;`Python`
-<br/><sub>给群聊的一键下载能力</sub>
-
-**04** &nbsp;[**atskill**](https://github.com/xqyhy/atskill) &nbsp;`Skill`
-<br/><sub>让 bot 学会正确地 @ 人</sub>
-
-<details>
-<summary><b>展开其余 12 个仓库</b></summary>
-
-<br/>
-
-- [astrbot_plugin_chat_limit](https://github.com/xqyhy/astrbot_plugin_chat_limit) — 忽略指定用户、闭嘴、限制对话次数
-- [astrbot_plugin_doubao-flavor](https://github.com/xqyhy/astrbot_plugin_doubao-flavor) — 豆包风味发言
-- [astrbot_plugin_vrc_friend_radar](https://github.com/xqyhy/astrbot_plugin_vrc_friend_radar) — VRC 好友动向雷达
+- [astrbot_plugin_jmcomic-Download](https://github.com/xqyhy/astrbot_plugin_jmcomic-Download) — 给群聊的一键下载能力
+- [atskill](https://github.com/xqyhy/atskill) — 让 bot 学会正确地 @ 人
+- [astrbot_plugin_chat_limit](https://github.com/xqyhy/astrbot_plugin_chat_limit) — 忽略指定用户、闭嘴、限制次数
 - [astrbot_plugin_parser](https://github.com/xqyhy/astrbot_plugin_parser) — 万能链接解析器
-- [astrbot_plugin_reread](https://github.com/xqyhy/astrbot_plugin_reread) — 复读姬
-- [NapCatQQ-](https://github.com/xqyhy/NapCatQQ-) — NapCat 归档
 - [全部仓库 →](https://github.com/xqyhy?tab=repositories)
-
-</details>
 
 ---
 
 ### 数据
 
+<!-- C.14 折线图 -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=xqyhy&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&theme=github_dark&title_color=22D3EE&icon_color=3B82F6&text_color=C9D3E0" alt="GitHub stats" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xqyhy&bg_color=12101A&color=CDB4DB&line=FFAFCC&point=BDE0FE&area=true&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="activity graph" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xqyhy&layout=compact&hide_border=true&langs_count=6&theme=github_dark&title_color=22D3EE&text_color=C9D3E0" alt="Top languages" />
-</p>
-
----
-
-### 贡献
-
+<!-- D.17 蛇 -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xqyhy/xqyhy/output/github-contribution-grid-snake-dark.svg" />
@@ -102,9 +96,68 @@
 
 ---
 
+### 最近在写
+
+<!-- E.26 提交流 -->
+<!-- BLOG-POST-LIST:START -->
+
+- 还没有内容，按 SETUP.md 配好 Action 后自动填充
+
+<!-- BLOG-POST-LIST:END -->
+
+<!-- E.23 文章流 -->
+<!-- FEED-POST-LIST:START -->
+
+- 还没有内容，按 SETUP.md 配好 Action 后自动填充
+
+<!-- FEED-POST-LIST:END -->
+
+---
+
+### 随手
+
 <p align="center">
-  <sub>
-    <code>GITHUB.COM/XQYHY</code> &nbsp;·&nbsp; <code>FOX-fox_fox@qq.com</code><br/>
-    能跑就先跑，跑崩了再改，改完记得写注释。
-  </sub>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xqyhy&bg_color=12101A&title_color=CDB4DB&text_color=BDE0FE&icon_color=FFAFCC&border_color=3A2F52" width="100%" alt="summary" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=xqyhy&label=PROFILE+VIEWS&color=FFAFCC&style=for-the-badge" alt="views" />
+  <img src="https://img.shields.io/badge/-FOX--fox__fox%40qq.com-12101A?style=for-the-badge&logo=maildotru&logoColor=CDB4DB" alt="mail" />
+</p>
+
+<!-- F.31 世界地图：注册 clustrmaps 后填 ID
+<p align="center">
+  <img src="//www.clustrmaps.com/map_v2.png?d=YOUR_ID&cl=12101A&w=a" width="100%" alt="visitor map" />
+</p>
+-->
+
+---
+
+<!-- F.32 每日一言 / F.33 名言 -->
+<!-- QUOTE:START -->
+
+> 「先让它正确，再让它快，最后才让它好看。」
+
+<sub>— 每日一言 · 2026-12-07</sub>
+
+<!-- QUOTE:END -->
+
+---
+
+<!-- G.39 天气同步 -->
+<!-- WEATHER:START -->
+
+<sub>☁️ 天气拉取失败（URLError），已保留上一版</sub>
+
+<!-- WEATHER:END -->
+
+---
+
+<p align="center">
+  <sub><code>GITHUB.COM/XQYHY</code><br/>代码写得糙，但能跑；人有点懒，但不会跑。</sub>
+</p>
+
+<!-- 页脚波浪 -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B1828,45:3A2F52,100:1B1828&height=130&section=footer&text=thanks%20for%20visiting&fontSize=20&fontColor=CDB4DB&animation=twinkling" width="100%" alt="footer" />
 </p>

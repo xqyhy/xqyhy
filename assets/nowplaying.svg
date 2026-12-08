@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="78" viewBox="0 0 1200 78" role="img" aria-label="now playing">
+  <title>now playing</title>
+
+  <!--
+    「正在听」卡片：静态内容 + 频谱动画，不依赖任何外部服务。
+    配色：#CDB4DB 丁香紫 · #FFC8DD 浅粉 · #FFAFCC 玫瑰 · #BDE0FE · #A2D2FF 天蓝
+  -->
+
+  <defs>
+    <linearGradient id="npbg" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#12101A"/>
+      <stop offset="50%" stop-color="#181428"/>
+      <stop offset="100%" stop-color="#12101A"/>
+    </linearGradient>
+    <linearGradient id="npbar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFAFCC"/>
+      <stop offset="100%" stop-color="#A2D2FF"/>
+    </linearGradient>
+    <clipPath id="npclip"><rect x="0" y="0" width="1200" height="78" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="78" fill="url(#npbg)"/>
+  <g clip-path="url(#npclip)">
+    <ellipse cx="120" cy="0" rx="260" ry="90" fill="#CDB4DB" fill-opacity="0.10"/>
+    <ellipse cx="1080" cy="78" rx="240" ry="80" fill="#A2D2FF" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="77" rx="10" fill="none" stroke="#CDB4DB" stroke-opacity="0.22"/>
+
+  <!-- 专辑封面 -->
+  <rect x="16" y="15" width="48" height="48" rx="7" fill="#1B1828"/>
+  <rect x="16" y="15" width="48" height="48" rx="7" fill="none" stroke="#CDB4DB" stroke-opacity="0.45"/>
+  <circle cx="40" cy="39" r="9" fill="none" stroke="#FFC8DD" stroke-opacity="0.85" stroke-width="1.6"/>
+  <circle cx="40" cy="39" r="2.6" fill="#FFAFCC">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="80" y="32" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="2.6" fill="#FFAFCC">NOW PLAYING</text>
+  <text x="80" y="54" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="17" font-weight="600" fill="#F3EFFA">Rewind</text>
+  <text x="180" y="54" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="14" fill="#CDB4DB" fill-opacity="0.7">— 改这行成你常听的歌</text>
+
+  <rect x="470" y="35" width="420" height="3" rx="1.5" fill="#CDB4DB" fill-opacity="0.16"/>
+  <rect x="470" y="35" width="156" height="3" rx="1.5" fill="url(#npbar)">
+    <animate attributeName="width" values="120;162;120" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="470" y="60" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" fill="#CDB4DB" fill-opacity="0.5">1:24</text>
+  <text x="890" y="60" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" fill="#CDB4DB" fill-opacity="0.5">3:41</text>
+
+  <!-- 频谱 -->
+  <g transform="translate(940 24)">
+    <g>
+      <rect x="0"  y="10" width="3.4" height="14" fill="#CDB4DB"><animate attributeName="height" values="14;4;12;20;8;14" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y" values="10;20;12;4;16;10" dur="1.7s" repeatCount="indefinite"/></rect>
+      <rect x="8"  y="6"  width="3.4" height="18" fill="#FFC8DD"><animate attributeName="height" values="18;8;22;6;14;18" dur="2.1s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="y" values="6;16;2;18;10;6" dur="2.1s" begin="0.2s" repeatCount="indefinite"/></rect>
+      <rect x="16" y="2"  width="3.4" height="22" fill="#FFAFCC"><animate attributeName="height" values="22;10;26;8;18;22" dur="1.5s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="y" values="2;14;-2;16;6;2" dur="1.5s" begin="0.4s" repeatCount="indefinite"/></rect>
+      <rect x="24" y="8"  width="3.4" height="16" fill="#FFC8DD"><animate attributeName="height" values="16;6;20;4;12;16" dur="2.4s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="y" values="8;18;4;20;12;8" dur="2.4s" begin="0.1s" repeatCount="indefinite"/></rect>
+      <rect x="32" y="4"  width="3.4" height="20" fill="#BDE0FE"><animate attributeName="height" values="20;9;24;6;16;20" dur="1.9s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="y" values="4;15;0;18;8;4" dur="1.9s" begin="0.5s" repeatCount="indefinite"/></rect>
+      <rect x="40" y="12" width="3.4" height="12" fill="#A2D2FF"><animate attributeName="height" values="12;3;16;6;10;12" dur="2.2s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="y" values="12;21;8;18;14;12" dur="2.2s" begin="0.3s" repeatCount="indefinite"/></rect>
+      <rect x="48" y="6"  width="3.4" height="18" fill="#BDE0FE"><animate attributeName="height" values="18;7;22;5;15;18" dur="1.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="y" values="6;17;2;19;9;6" dur="1.8s" begin="0.6s" repeatCount="indefinite"/></rect>
+      <rect x="56" y="10" width="3.4" height="14" fill="#A2D2FF"><animate attributeName="height" values="14;5;18;3;11;14" dur="2s" begin="0.15s" repeatCount="indefinite"/><animate attributeName="y" values="10;19;6;21;13;10" dur="2s" begin="0.15s" repeatCount="indefinite"/></rect>
+    </g>
+  </g>
+</svg>
