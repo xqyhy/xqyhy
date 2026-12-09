@@ -37,7 +37,6 @@
 
 <p align="center">
   <b>自托管 · 边缘设备 · 折腾不止</b><br/>
-  <sub>VPS 上常年跑着一堆服务，自己写的插件比用它们的人还多。</sub>
 </p>
 
 <p align="center">
