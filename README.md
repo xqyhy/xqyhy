@@ -26,7 +26,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img src="assets/banner-light.svg" alt="xqyhy — 自托管 · 机器人插件 · Linux" width="100%" />
+    <img src="assets/banner-light.svg" alt="xqyhy — 自托管 · 边缘设备 · Linux" width="100%" />
   </picture>
 </p>
 
