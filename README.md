@@ -181,3 +181,21 @@
     <img src="assets/footer-light.svg" alt="" width="100%" />
   </picture>
 </p>
+
+
+------
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xuanc1120-prog/xuanc1120-prog/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xuanc1120-prog/xuanc1120-prog/output/github-contribution-grid-snake-sakura.svg" />
+    <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/xuanc1120-prog/xuanc1120-prog/output/github-contribution-grid-snake-sakura.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=xuanc1120-prog&hide_border=true&background=00000000&stroke=5C3D2E&ring=FF8559&fire=FFCB5C&currStreakNum=FFF1DE&sideNums=FFF1DE&currStreakLabel=FF8559&sideLabels=D4B9A0&dates=9E826C" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=xuanc1120-prog&hide_border=true&background=00000000&stroke=E6C39A&ring=E06338&fire=F2A83B&currStreakNum=3B241A&sideNums=3B241A&currStreakLabel=E06338&sideLabels=7A5643&dates=A6846E" />
+    <img src="https://streak-stats.demolab.com/?user=xuanc1120-prog&hide_border=true&background=00000000&stroke=E6C39A&ring=E06338&fire=F2A83B&currStreakNum=3B241A&sideNums=3B241A&currStreakLabel=E06338&sideLabels=7A5643&dates=A6846E" alt="GitHub Streak Stats" width="495" />
+  </picture>
+</p>
