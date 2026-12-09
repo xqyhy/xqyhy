@@ -5,16 +5,18 @@
   配色  #CDB4DB 丁香紫 · #FFC8DD 浅粉 · #FFAFCC 玫瑰 · #BDE0FE 天蓝 · #A2D2FF 浅蓝
   底色  #12101A     卡面  #1A1B27     描边  #3A2F52
   ─────────────────────────────────────────────────────────────────
-  一起上传的 16 个文件（assets/）
+  一起上传：README.md + assets/（18 张 SVG）+ scripts/ + .github/workflows/
     banner-dark/light        头图
     marquee-dark/light       技术栈轮播（SMIL 动画，两行反向）
     project-parser / project-logs / project-reread / project-shaft × dark/light   项目卡片
-    guestbook-dark/light     留言板卡片
+    guestbook-dark/light     留言板卡片（入口）
+    guestbook-board-dark/light  留言板内容（由 Action 生成，别手改）
     footer-dark/light        页脚波浪
   ─────────────────────────────────────────────────────────────────
   发布：新建 public 仓库 xqyhy/xqyhy → 传 README.md 和 assets/ → 完成
-  留言板：会跳到 issues/new，第一次用之前建一个 guestbook 标签（可选）
-  可选：传 .github/workflows/snake.yml，Actions 手动跑一次，再把 D.17 的注释壳拆掉
+  留言板：建一个 guestbook 标签 → 别人点卡片提 issue → guestbook.yml 自动把 issue 画进板子
+  贪吃蛇：连 .github/workflows/snake.yml 一起传，首次 push 会自动触发，
+        约 1 分钟产出 output 分支上的图；想立刻看到就进 Actions 点 Run workflow
   ─────────────────────────────────────────────────────────────────
 -->
 
@@ -127,10 +129,7 @@
   <img width="100%" src="https://ghchart.rshah.org/FFAFCC/xqyhy" alt="近十二个月贡献图" />
 </p>
 
-<!--
-  D.17 贪吃蛇：传 .github/workflows/snake.yml → Actions 里 Run workflow 一次 →
-  output 分支出现 github-contribution-grid-snake*.svg 之后，删掉这一整段的注释壳。
-
+<!-- D.17 贪吃蛇：由 snake.yml 在 Actions 里生成，产物推到 output 分支 -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xqyhy/xqyhy/output/github-contribution-grid-snake-dark.svg" />
@@ -138,7 +137,6 @@
     <img alt="contribution snake" src="https://raw.githubusercontent.com/xqyhy/xqyhy/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </p>
--->
 
 <br/>
 
@@ -152,6 +150,15 @@
       <img src="assets/guestbook-light.svg" alt="留言板" width="100%" />
     </picture>
   </a>
+</p>
+
+<!-- D.18 留言板内容：由 guestbook.yml 把带 guestbook 标签的 issue 渲染成这两张图 -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/guestbook-board-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/guestbook-board-light.svg" />
+    <img src="assets/guestbook-board-light.svg" alt="留言板内容" width="100%" />
+  </picture>
 </p>
 
 <br/>
