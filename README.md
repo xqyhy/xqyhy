@@ -1,12 +1,13 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/rooftop-night.svg">
-    <img src="assets/rooftop-day.svg" width="100%" alt="xqyhy · 一只围着蓝围巾的狐狸，守着屋顶上的终端">
+    <img src="assets/rooftop-day.svg" width="100%" alt="xqyhy · 海湾上空从日落变为极光，列车驶过铁桥，狐狸守在终端旁">
   </picture>
 </p>
 
 <p align="center">
   <strong>嗨，窝是 xqyhy！</strong><br>
+  在 Linux 上养了一只 AstrBot，平时给它写插件，偶尔给自己写游戏。
 </p>
 
 ## <img src="assets/gamepad.svg" width="30" alt=""> 我的项目
@@ -55,7 +56,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg">
-    <img src="assets/github-contribution-grid-snake-sakura.svg" width="100%" alt="粉色贪吃蛇沿着 xqyhy 的 GitHub 贡献日历吃掉有贡献的格子">
+    <img src="assets/github-contribution-grid-snake-sakura.svg" width="100%" alt="金色贪吃蛇沿着 xqyhy 的 GitHub 贡献日历吃掉有贡献的格子">
   </picture>
 </p>
 
