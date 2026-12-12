@@ -7,7 +7,6 @@
 
 <p align="center">
   <strong>嗨，窝是 xqyhy！</strong><br>
-  在 Linux 上养了一只 AstrBot，平时给它写插件，偶尔给自己写游戏。
 </p>
 
 ## <img src="assets/gamepad.svg" width="30" alt=""> 我的项目
